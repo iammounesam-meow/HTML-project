@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="آموزش برنامه نویسی">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" href="/yooni/images.png">
+        <meta name="author" content="Mounes">
+
+        <title>تکلیف طراحی وب</title>
+
+        <head>
+            <body>
+                <section>
+                    <h1>
+                        <span>سلام</span>
+                        <span>خوش آمدید</span>
+                    </h1>
+                    <h2>مسیر یادگیری</h2>
+                    <p>با این مسیر ساده قدم به قدم به یک توسعه دهنده وب تبدیل شوید.</p>
+                    <ol type="A">
+                        <li>
+                            <h3>یادگیری HTML</h3>
+                            <p>ساختار صفحات وب</p>
+                        </li>
+                        <li>
+                            <h3>یادگیری CSS</h3>
+                            <P>زیبا تر کردن صفحات</P>
+                        </li>
+                        <li>
+                            <h3>تمرین و پروژه</h3>
+                            <p>تقویت مهارت با پروژه های کوچک</p>
+                        </li>
+                        <li>
+                            <h3>گسترش توانایی ها</h3>
+                            <p>ورود به مسیر های پیشرفته تر</p>
+                        </li>
+                    </ol>
+                </section>
+            <section>
+        <h2><b><i>فرم ثبت نام در دوره ها</i></b></h2>
+        <p><i>برای شرکت در دوره های اموزشی اطلاعات خود را وارد کنید<span style="color: chocolate;">(فرم تمرینی)</span></i></p>
+        <p>برای ورود به سایت
+            <a href="https://yoonimeowing.ir">اینجا کلیک کنید</a>
+        و ادامه دهید.
+        </p>
+        <form action="/register">نام/ نام خانوادگی/ شماره تماس/ دوره مورد نظر</form>
+
+        <p>
+            رمز عبور خود را<strong>به هیچکس ندهید</strong>
+        </p>
+        
+                    <form action="#">
+                        <div>
+                            <label for="fullname">نام و نام خانوادگی</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="برای مثال: مونس عموهاشمی">
+                        </div>
+                        <div>
+                            <label for="email">آدرس ایمیل</label>
+                            <input type="email" id="email" name="email" placeholder="example@email.com">
+                        </div>
+                        <div>
+                            <label for="country">کشور</label>
+                            <input type="text" name="country" value="Iran">
+                        </div>
+                        <div>
+                            <label for="course">دوره ی مورد نظر</label>
+                            <select name="course" id="course">
+                              <option value="">انتخاب کنید</option>
+                              <option value="html">دوره HTML</option>
+                              <option value="css">دوره CSS</option>
+                              <option value="JS">دوره JavaScript</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="mpre information">اطلاعات بیشتر</label>
+                            <input type="number" min="10" max="50"/>
+                            <input type="password">
+                        </div>
+                        <div>
+                            <input type="radio">
+
+                            <input type="radio" id="online" name="coursetype" value="online">
+                            <label for="online">آنلاین</label>
+                            <input type="radio" id="offline" name="coursetype" value="offline">
+                            <label for="offline">حضوری</label>
+                        </div>
+
+                        <button type="submit"><b>ثبت نام</b></button>
+                    </form>
+            </section>
+
+         <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+         </head>
